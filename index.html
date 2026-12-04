@@ -166,6 +166,17 @@ td img, th img { max-width: 120px; height: auto; border-radius: 4px; vertical-al
   padding: 0 12px; display: inline-block;
 }
 @media print { .dg svg { max-width: 100%; } }
+
+/* ===== 出品方署名 ===== */
+.byline { font-size: 10pt; color: var(--primary-2); margin: 12px 0 0; letter-spacing: .3px; }
+.byline a { color: var(--primary); text-decoration: none; border-bottom: 1px solid #c9d3ea; }
+.colophon {
+  margin: 56px 0 0; padding: 22px 0 0; border-top: 2px solid var(--primary);
+  text-align: center; color: #666; font-size: 9.5pt; line-height: 1.9;
+  page-break-inside: avoid;
+}
+.colophon strong { color: var(--primary); }
+.colophon .site { color: var(--primary-2); letter-spacing: .5px; }
 </style>
 </head>
 <body>
@@ -173,7 +184,7 @@ td img, th img { max-width: 120px; height: auto; border-radius: 4px; vertical-al
   <h1>AI圈黑话大全</h1>
   <p class="subtitle">读懂智能体时代的通用语</p>
   <p class="date">报告日期：2026年12月5日 · 修订版 v3</p>
-  <p class="date">初版2026年12月4日 · 七章146条 ｜ 增补版新增八章192条</p>
+  <p class="date">初版2026年12月4日 · 七章146条 ｜ 增补版新增八章192条</p><p class="byline">由 <a href="https://fiddling.work" target="_blank" rel="noopener">fiddling 科技工作室</a> 整理编写 · <a href="https://fiddling.work" target="_blank" rel="noopener">fiddling.work</a></p>
 </div>
 
 <div class="summary-card">
@@ -599,6 +610,13 @@ document.querySelectorAll('table').forEach(function(t){
   d.appendChild(t);
 });
 </script>
+
+
+<div class="colophon">
+  <p><strong>AI 圈黑话大全</strong>　修订版 v3 · 2026 年 12 月</p>
+  <p>由 <span class="site">fiddling 科技工作室</span> 整理编写　·　<span class="site">fiddling.work</span></p>
+  <p>文字内容采用 CC BY 4.0 许可，转载或改编请注明出处。</p>
+</div>
 
 </body>
 </html>

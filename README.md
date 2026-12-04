@@ -1,6 +1,8 @@
 # AI 圈黑话大全
 
-**读懂智能体时代的通用语。** 15 章 338 条，每条一句话解释，配 18 张矢量示意图。
+**读懂智能体时代的通用语。**
+
+由 **fiddling 科技工作室** 整理编写 · [fiddling.work](https://fiddling.work) 15 章 338 条，每条一句话解释，配 18 张矢量示意图。
 
 > 在线读：[brathonbai.github.io/ai-jargon-glossary](https://brathonbai.github.io/ai-jargon-glossary/)
 
@@ -59,6 +61,10 @@
 ## 关于引用
 
 每条的 `[来源]` 指向该定义所依据的公开资料（官方文档、论文、行业报道）。链接是溯源用的，内容解释做了重写与压缩。如果某个链接失效，欢迎提 issue。
+
+## 出品
+
+本手册由 **fiddling 科技工作室** 整理编写 · [fiddling.work](https://fiddling.work)
 
 ## 许可
 
