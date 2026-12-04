@@ -4,7 +4,7 @@
 
 由 **fiddling 科技工作室** 整理编写 · [fiddling.work](https://fiddling.work) 15 章 338 条，每条一句话解释，配 18 张矢量示意图。
 
-> 在线读：[brathonbai.github.io/ai-jargon-glossary](https://brathonbai.github.io/ai-jargon-glossary/)
+> 在线读：**[heihua.fiddling.work](https://heihua.fiddling.work/)**
 
 ![预览](assets/preview.png)
 
@@ -40,7 +40,8 @@
 
 ## 怎么读
 
-- **网页版**：直接打开 [index.html](index.html)，或访问 Pages 地址。
+- **网页版**：[heihua.fiddling.work](https://heihua.fiddling.work/)（Cloudflare 托管），或直接打开仓库里的 [index.html](index.html)。
+- **镜像**：[brathonbai.github.io/ai-jargon-glossary](https://brathonbai.github.io/ai-jargon-glossary/)（GitHub Pages）。
 - **打印版**：[ai-jargon-glossary.pdf](ai-jargon-glossary.pdf)，A4 排版，约 42 页。
 - 单文件 HTML，无外部图片依赖，断网可用。
 
