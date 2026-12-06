@@ -2,7 +2,7 @@
 
 **读懂智能体时代的通用语。**
 
-由 **fiddling 科技工作室** 整理编写 · [fiddling.work](https://fiddling.work) 15 章 338 条，每条一句话解释，配 18 张矢量示意图。
+由 **fiddling 科技工作室** 发起整理 · [fiddling.work](https://fiddling.work) 15 章 338 条，每条一句话解释，配 18 张矢量示意图。
 
 > 在线读：**[heihua.fiddling.work](https://heihua.fiddling.work/)**
 
@@ -65,7 +65,7 @@
 
 ## 出品
 
-本手册由 **fiddling 科技工作室** 整理编写 · [fiddling.work](https://fiddling.work)
+本手册由 **fiddling 科技工作室** 发起整理 · [fiddling.work](https://fiddling.work)
 
 ## 许可
 
