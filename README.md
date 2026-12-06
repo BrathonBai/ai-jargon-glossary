@@ -41,6 +41,7 @@
 ## 怎么读
 
 - **网页版**：[heihua.fiddling.work](https://heihua.fiddling.work/)（Cloudflare 托管），或直接打开仓库里的 [index.html](index.html)。
+- **深色模式**：跟随系统偏好自动切换；也可点右上角按钮，或用 [heihua.fiddling.work/?theme=dark](https://heihua.fiddling.work/?theme=dark) 固定深色（打印始终是白底）。
 - **镜像**：[brathonbai.github.io/ai-jargon-glossary](https://brathonbai.github.io/ai-jargon-glossary/)（GitHub Pages）。
 - **打印版**：[ai-jargon-glossary.pdf](ai-jargon-glossary.pdf)，A4 排版，约 42 页。
 - 单文件 HTML，无外部图片依赖，断网可用。
