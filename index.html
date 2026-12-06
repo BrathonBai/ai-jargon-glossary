@@ -177,9 +177,96 @@ td img, th img { max-width: 120px; height: auto; border-radius: 4px; vertical-al
 }
 .colophon strong { color: var(--primary); }
 .colophon .site { color: var(--primary-2); letter-spacing: .5px; }
+
+/* ===== 矢量示意图（修订版）===== */
+.dg { margin: 22px 0 20px; text-align: center; page-break-inside: avoid; }
+.dg svg { width: 100%; max-width: 780px; height: auto; display: block; margin: 0 auto; }
+.dg figcaption {
+  margin-top: 8px; font-size: 9.5pt; color: #666; line-height: 1.5;
+  padding: 0 12px; display: inline-block;
+}
+@media print { .dg svg { max-width: 100%; } }
+
+/* ===== 出品方署名 ===== */
+.byline { font-size: 10pt; color: var(--primary-2); margin: 12px 0 0; letter-spacing: .3px; }
+.byline a { color: var(--primary); text-decoration: none; border-bottom: 1px solid #c9d3ea; }
+.colophon {
+  margin: 56px 0 0; padding: 22px 0 0; border-top: 2px solid var(--primary);
+  text-align: center; color: #666; font-size: 9.5pt; line-height: 1.9;
+  page-break-inside: avoid;
+}
+.colophon strong { color: var(--primary); }
+.colophon .site { color: var(--primary-2); letter-spacing: .5px; }
+
+/* ===== 深色主题（仅屏幕，打印始终浅色）===== */
+.theme-toggle {
+  position: fixed; top: 14px; right: 14px; z-index: 99;
+  font: inherit; font-size: 11px; line-height: 1;
+  padding: 8px 12px; border-radius: 999px; cursor: pointer;
+  color: var(--primary); background: #fff; border: 1px solid #d6dced;
+  box-shadow: 0 2px 10px rgba(30,42,90,.08); transition: all .15s;
+}
+.theme-toggle:hover { border-color: var(--primary); }
+@media screen {
+  html.dark { color-scheme: dark; }
+  html.dark .theme-toggle { color: #cfd8ef; background: #1b2231; border-color: #33405c; box-shadow: none; }
+  html.dark body { background: #0f1218; color: #d5dae4; }
+  html.dark .title-block { border-bottom-color: #3a4a7a; }
+  html.dark .title-block h1 { color: #e3e9f7; }
+  html.dark .title-block .subtitle { color: #9aa5bd; }
+  html.dark .title-block .date { color: #6d778f; }
+  html.dark .byline { color: #8fa3d6; }
+  html.dark .byline a { color: #a9bcf0; border-bottom-color: #3a4a7a; }
+  html.dark h2 { color: #e3e9f7; border-left-color: #556fb8; }
+  html.dark h3 { color: #b9c6ea; }
+  html.dark strong { color: #e8edf7; }
+  html.dark .summary-card { background: #161d2c; border-left-color: #556fb8; }
+  html.dark .summary-card strong { color: #c8d4f0; }
+  html.dark .toc-card { border-color: #2a3348; }
+  html.dark .toc-card .toc-title { color: #e3e9f7; }
+  html.dark .toc-card a { color: #a9bcf0; }
+  html.dark a { color: #7fb0ff; }
+  html.dark .ref { color: #7fb0ff; }
+  html.dark .dg figcaption { color: #8f99ae; }
+  html.dark .colophon { border-top-color: #3a4a7a; color: #8d97ac; }
+  html.dark .colophon strong { color: #e3e9f7; }
+  html.dark .colophon .site { color: #a9bcf0; }
+
+  /* 示意图：只改矩形与描边，文字颜色单独处理 */
+  html.dark .dg svg rect[fill="#ffffff"], html.dark .dg svg rect[fill="#fff"] { fill: #171c26; }
+  html.dark .dg svg rect[fill="#fbfcff"] { fill: #1a1f2a; }
+  html.dark .dg svg rect[fill="#f4f6fc"] { fill: #1e2433; }
+  html.dark .dg svg rect[fill="#f7f9fd"] { fill: #1c2231; }
+  html.dark .dg svg rect[fill="#eef1f9"] { fill: #232a3a; }
+  html.dark .dg svg rect[fill="#1e2a5a"] { fill: #33448a; }
+  html.dark .dg svg rect[stroke="#d6dced"], html.dark .dg svg rect[stroke="#e6eaf4"],
+  html.dark .dg svg rect[stroke="#dbe2f0"], html.dark .dg svg rect[stroke="#e2e8f0"],
+  html.dark .dg svg rect[stroke="#e3e8f3"] { stroke: #333d55; }
+  html.dark .dg svg rect[stroke="#c9d3ea"] { stroke: #3d4a68; }
+  html.dark .dg svg text[fill="#333333"] { fill: #d7dce6; }
+  html.dark .dg svg text[fill="#1e2a5a"] { fill: #b3c3ef; }
+  html.dark .dg svg text[fill="#3b4a8c"] { fill: #9db0e8; }
+  html.dark .dg svg text[fill="#7b8399"] { fill: #97a1b8; }
+  html.dark .dg svg text[fill="#6c7ba6"] { fill: #9db0e8; }
+  html.dark .dg svg text[fill="#a94442"] { fill: #e88a86; }
+  html.dark .dg svg line[stroke="#9aa3bb"] { stroke: #6f7b96; }
+  html.dark .dg svg path[fill="#9aa3bb"] { fill: #6f7b96; }
+}
+@media print { .theme-toggle { display: none; } }
 </style>
+<script>
+try{
+  var q = new URLSearchParams(location.search).get('theme');
+  var saved = q || localStorage.getItem('ai-jargon-theme');
+  if (saved === 'dark' || (!saved && matchMedia('(prefers-color-scheme: dark)').matches)) {
+    document.documentElement.classList.add('dark');
+  }
+}catch(e){}
+</script>
 </head>
 <body>
+<button id="themeToggle" class="theme-toggle" type="button" aria-label="切换深浅色">切换</button>
+
 <div class="title-block">
   <h1>AI圈黑话大全</h1>
   <p class="subtitle">读懂智能体时代的通用语</p>
@@ -630,5 +717,17 @@ document.querySelectorAll('table').forEach(function(t){
   <p>文字内容采用 CC BY 4.0 许可，转载或改编请注明出处。</p>
 </div>
 
+<script>
+(function(){
+  var k='ai-jargon-theme', root=document.documentElement, btn=document.getElementById('themeToggle');
+  function label(){ btn.textContent = root.classList.contains('dark') ? '☀ 浅色' : '◐ 深色'; }
+  btn.addEventListener('click', function(){
+    root.classList.toggle('dark');
+    try{ localStorage.setItem(k, root.classList.contains('dark') ? 'dark' : 'light'); }catch(e){}
+    label();
+  });
+  label();
+})();
+</script>
 </body>
 </html>
