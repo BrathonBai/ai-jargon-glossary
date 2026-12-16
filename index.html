@@ -178,26 +178,6 @@ td img, th img { max-width: 120px; height: auto; border-radius: 4px; vertical-al
 .colophon strong { color: var(--primary); }
 .colophon .site { color: var(--primary-2); letter-spacing: .5px; }
 
-/* ===== 矢量示意图（修订版）===== */
-.dg { margin: 22px 0 20px; text-align: center; page-break-inside: avoid; }
-.dg svg { width: 100%; max-width: 780px; height: auto; display: block; margin: 0 auto; }
-.dg figcaption {
-  margin-top: 8px; font-size: 9.5pt; color: #666; line-height: 1.5;
-  padding: 0 12px; display: inline-block;
-}
-@media print { .dg svg { max-width: 100%; } }
-
-/* ===== 出品方署名 ===== */
-.byline { font-size: 10pt; color: var(--primary-2); margin: 12px 0 0; letter-spacing: .3px; }
-.byline a { color: var(--primary); text-decoration: none; border-bottom: 1px solid #c9d3ea; }
-.colophon {
-  margin: 56px 0 0; padding: 22px 0 0; border-top: 2px solid var(--primary);
-  text-align: center; color: #666; font-size: 9.5pt; line-height: 1.9;
-  page-break-inside: avoid;
-}
-.colophon strong { color: var(--primary); }
-.colophon .site { color: var(--primary-2); letter-spacing: .5px; }
-
 /* ===== 深色主题（仅屏幕，打印始终浅色）===== */
 .theme-toggle {
   position: fixed; top: 14px; right: 14px; z-index: 99;
@@ -270,13 +250,13 @@ try{
 <div class="title-block">
   <h1>AI圈黑话大全</h1>
   <p class="subtitle">读懂智能体时代的通用语</p>
-  <p class="date">报告日期：2026年12月7日 · 修订版 v4</p>
+  <p class="date">报告日期：2026年12月16日 · 修订版 v5</p>
   <p class="date">初版2026年12月4日 · 七章146条 ｜ 增补版新增八章192条</p><p class="byline">由 <a href="https://fiddling.work" target="_blank" rel="noopener">fiddling 科技工作室</a> 发起整理 · <a href="https://fiddling.work" target="_blank" rel="noopener">fiddling.work</a></p>
 </div>
 
 <div class="summary-card">
   <strong>简介</strong><br>
-  大模型把对话变成了接口，智能体则把对话变成了行动。围绕这一转变，一套新词汇正在迅速定型：从训练与推理的工程底座，到Harness与循环工程的运行框架，再到MCP、A2A等互联标准，词元与支付协议重写商业计量，RSI与可信治理划出能力和责任的边界。对开发者，这是读懂文档、选型框架的前提；对创业者，这是判断生态位的坐标系；对行业观察者，这是分辨技术实质与概念包装的钥匙。本版在初版七大分类146个词条的基础上，增补八章192个词条，并在初版章节内补齐后训练、RLVR等5条，按十五大分类收录343个词条：新增模型形态与能力边界、工程化四层楼（提示·上下文·Harness·循环）、评测观测与成本、算力与基础设施、生态组织与人机协作、具身智能与物理AI、治理合规与责任，并以一章圈内俚语收尾。每条一句话精准解释，帮助读者快速掌握智能体时代的通用语。全文配图均已重绘为矢量图，与正文同色系、可随版面缩放，打印不失真。
+  大模型把对话变成了接口，智能体则把对话变成了行动。围绕这一转变，一套新词汇正在迅速定型：从训练与推理的工程底座，到Harness与循环工程的运行框架，再到MCP、A2A等互联标准，词元与支付协议重写商业计量，RSI与可信治理划出能力和责任的边界。对开发者，这是读懂文档、选型框架的前提；对创业者，这是判断生态位的坐标系；对行业观察者，这是分辨技术实质与概念包装的钥匙。本版在初版七大分类146个词条的基础上，增补八章192个词条，在初版章节内补齐后训练、RLVR等5条，并新增「世界模型与表征学习」一章23条，按十六大分类收录366个词条：新增模型形态与能力边界、工程化四层楼（提示·上下文·Harness·循环）、评测观测与成本、算力与基础设施、生态组织与人机协作、具身智能与物理AI、治理合规与责任、世界模型与表征学习，并以一章圈内俚语收尾。每条一句话精准解释，帮助读者快速掌握智能体时代的通用语。全文配图均已重绘为矢量图，与正文同色系、可随版面缩放，打印不失真。
 
 <br><br>
 <strong>关于这本册子</strong><br>
@@ -302,7 +282,8 @@ try{
     <li><a href="#12">生态、组织与人机协作</a></li>
     <li><a href="#13">具身智能与物理AI</a></li>
     <li><a href="#14">治理、合规与责任</a></li>
-    <li><a href="#15">圈内俚语（附章）</a></li>
+    <li><a href="#15">世界模型与表征学习</a></li>
+    <li><a href="#16">圈内俚语（附章）</a></li>
   </ol>
 </nav>
 
@@ -660,7 +641,33 @@ try{
 <p><strong>Content Moderation｜内容审核</strong>：对输入输出做分类、拦截与复审的机制，是在中国境内上线任何AI产品的默认配置。</p>
 <p><strong>Responsible Scaling Policy｜负责任扩展政策</strong>：模型能力每上一个台阶就自动触发更严格安全评估与部署约束的内部治理框架，把"先发布再补课"改成"先承诺再发布"。</p>
 <p><strong>AI RMF｜AI风险管理框架</strong>：NIST发布的治理、映射、度量、管理四步法，是各国企业搭建AI风险体系时最常引用的一套通用模板<a class="ref" href="https://www.nist.gov/itl/ai-risk-management-framework" rel="noopener" target="_blank">[nist.gov]</a>。</p>
-<h2 id="15">15. 圈内俚语：那些上不了文档、但每天都在群里飞的话</h2>
+<h2 id="15">15. 世界模型与表征学习</h2>
+<p>第 1 章收过 World Model，这一章补的是它周围的方法学：在表征空间里做预测的 JEPA 家族、防止表征塌掉的几种手段，以及拿世界模型去搜动作（CEM、MPPI、MPC）或干脆不搜（免搜索控制）的几条路线。这两年具身智能的论文里，这些词几乎每篇都会出现。</p>
+<p><strong>JEPA (Joint Embedding Predictive Architecture)｜联合嵌入预测架构</strong>：不在像素或词元层面重建细节，而是在表征空间里预测被遮住或未来部分的表征；用抽象表示做预测，省掉生成式重建的算力开销<a class="ref" href="https://openreview.net/forum?id=BZ5a1r-kVsf" rel="noopener" target="_blank">[OpenReview]</a>。</p>
+<figure class="dg"><svg viewBox="0 0 860 262" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="JEPA 联合嵌入预测架构" font-family='"PingFang SC","Noto Sans SC","Heiti SC","Microsoft YaHei",sans-serif'><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7b8399"/></marker></defs><rect x="10" y="8" width="840" height="250" rx="8" fill="#fbfcff" stroke="#e6eaf4" stroke-width="1"/><text x="30" y="40" font-size="15" fill="#1e2a5a" text-anchor="start" font-weight="600">JEPA：在表征空间里预测</text><text x="212.0" y="40" font-size="11" fill="#7b8399" text-anchor="start">不重建像素，只对齐“预测出来的表示”和“目标表示”</text><rect x="30" y="62" width="150" height="46" rx="5" fill="#eef1f9" stroke="#d6dced" stroke-width="1"/><text x="105.0" y="82.0" font-size="10.5" fill="#7b8399" text-anchor="middle">输入图像</text><text x="105.0" y="97.0" font-size="9.5" fill="#7b8399" text-anchor="middle" opacity="0.85">切成若干小块</text><line x1="184" y1="85" x2="208" y2="85" stroke="#7b8399" stroke-width="1.4" marker-end="url(#ar)"/><rect x="212" y="62" width="118" height="46" rx="5" fill="#fff" stroke="#3b4a8c" stroke-width="1"/><text x="271.0" y="89.0" font-size="10.5" fill="#333333" text-anchor="middle">上下文块</text><line x1="334" y1="85" x2="358" y2="85" stroke="#7b8399" stroke-width="1.4" marker-end="url(#ar)"/><rect x="362" y="62" width="130" height="46" rx="5" fill="#eef1f9" stroke="#3b4a8c" stroke-width="1"/><text x="427.0" y="89.0" font-size="10.5" fill="#1e2a5a" text-anchor="middle">编码器 fθ</text><line x1="496" y1="85" x2="520" y2="85" stroke="#7b8399" stroke-width="1.4" marker-end="url(#ar)"/><rect x="524" y="62" width="130" height="46" rx="5" fill="#eef1f9" stroke="#3b4a8c" stroke-width="1"/><text x="589.0" y="89.0" font-size="10.5" fill="#1e2a5a" text-anchor="middle">预测器 gφ</text><line x1="658" y1="85" x2="682" y2="85" stroke="#7b8399" stroke-width="1.4" marker-end="url(#ar)"/><rect x="686" y="62" width="150" height="46" rx="5" fill="#1e2a5a" stroke="#1e2a5a" stroke-width="1"/><text x="761.0" y="89.0" font-size="10.5" fill="#fff" text-anchor="middle">预测表征 ẑ</text><rect x="30" y="168" width="150" height="46" rx="5" fill="#eef1f9" stroke="#d6dced" stroke-width="1"/><text x="105.0" y="188.0" font-size="10.5" fill="#7b8399" text-anchor="middle">目标块</text><text x="105.0" y="203.0" font-size="9.5" fill="#7b8399" text-anchor="middle" opacity="0.85">被遮住的那块</text><line x1="184" y1="191" x2="208" y2="191" stroke="#7b8399" stroke-width="1.4" marker-end="url(#ar)"/><rect x="212" y="168" width="190" height="46" rx="5" fill="#eef1f9" stroke="#d6dced" stroke-width="1"/><text x="307.0" y="188.0" font-size="10.5" fill="#3b4a8c" text-anchor="middle">目标编码器 fθ̄</text><text x="307.0" y="203.0" font-size="9.5" fill="#3b4a8c" text-anchor="middle" opacity="0.85">EMA 慢更新</text><line x1="406" y1="191" x2="430" y2="191" stroke="#7b8399" stroke-width="1.4" marker-end="url(#ar)"/><rect x="434" y="168" width="170" height="46" rx="5" fill="#fff" stroke="#3b4a8c" stroke-width="1"/><text x="519.0" y="195.0" font-size="10.5" fill="#333333" text-anchor="middle">目标表征 z_t</text><text x="519" y="206" font-size="8.5" fill="#a94442" text-anchor="middle">stop-gradient</text><line x1="761" y1="110" x2="761" y2="142" stroke="#7b8399" stroke-width="1.4" marker-end="url(#ar)"/><line x1="604" y1="191" x2="682" y2="162" stroke="#7b8399" stroke-width="1.4" marker-end="url(#ar)"/><rect x="686" y="140" width="150" height="52" rx="6" fill="#fff" stroke="#1e2a5a" stroke-width="1.4"/><text x="761" y="162" font-size="10" fill="#1e2a5a" text-anchor="middle">L = ‖ẑ − sg(z_t)‖²</text><text x="761" y="179" font-size="9" fill="#7b8399" text-anchor="middle">只在这一步比</text><text x="10" y="244" font-size="11" fill="#7b8399" text-anchor="start">目标分支不回传梯度：防止两边一起塌成同一个常数；I-JEPA 做图像、V-JEPA 做视频、LeWM 做世界模型，换的是数据不是范式。</text></svg><figcaption>JEPA：在表征空间里预测，而不是重建像素</figcaption></figure>
+<p><strong>I-JEPA｜图像联合嵌入预测架构</strong>：遮住图像的一部分，用可见块在潜空间里预测被遮块的表征，2023 年给出了 JEPA 在图像上的第一个有效实现<a class="ref" href="https://arxiv.org/abs/2301.08243" rel="noopener" target="_blank">[arXiv]</a>。</p>
+<p><strong>V-JEPA｜视频联合嵌入预测架构</strong>：把预测对象换成视频的时空区域表征；V-JEPA 2 进一步引入动作条件，可直接用于机器人规划与控制<a class="ref" href="https://arxiv.org/abs/2404.08471" rel="noopener" target="_blank">[arXiv]</a>。</p>
+<p><strong>LeWM (LeWorldModel)｜极简端到端 JEPA 世界模型</strong>：只用“下一表征预测 + 高斯分布正则”两个损失项，就能从原始像素端到端稳定地训练 JEPA，2026 年提出<a class="ref" href="https://arxiv.org/abs/2603.19312" rel="noopener" target="_blank">[arXiv]</a>。</p>
+<p><strong>SIGReg｜切片各向同性高斯正则</strong>：用随机投影把潜表示投到一维、再做分布拟合检验，逼嵌入接近各向同性高斯；LeJEPA 提出它来防止表征坍塌<a class="ref" href="https://arxiv.org/abs/2511.08544" rel="noopener" target="_blank">[arXiv]</a>。</p>
+<p><strong>Representation Collapse｜表征坍塌</strong>：编码器把所有输入映射成同一常数或塌到低秩，损失很低但信息没了，是自监督学习与世界模型训练最常见的失败模式<a class="ref" href="https://arxiv.org/abs/2105.04906" rel="noopener" target="_blank">[arXiv]</a>。</p>
+<p><strong>Stop-Gradient｜停止梯度</strong>：在计算图里截断某条分支的反向传播，让它只提供“目标”而不被更新；JEPA 的目标分支、INTACT 里的 sg(z_g) 都靠它<a class="ref" href="https://arxiv.org/abs/2011.10566" rel="noopener" target="_blank">[arXiv]</a>。</p>
+<p><strong>EMA Teacher｜指数移动平均教师</strong>：用历史权重的滑动平均维护一个更新很慢的教师网络，给预测任务提供稳定目标，是 BYOL、DINO 一类方法防坍塌的常用组件<a class="ref" href="https://arxiv.org/abs/2006.07733" rel="noopener" target="_blank">[arXiv]</a>。</p>
+<p><strong>Masked Modeling｜掩码建模</strong>：随机遮住输入的一部分、让模型还原被遮内容；BERT、MAE 在词元或像素层做，JEPA 则把同一个思路搬到表征层<a class="ref" href="https://arxiv.org/abs/2111.06377" rel="noopener" target="_blank">[arXiv]</a>。</p>
+<p><strong>Linear Probing｜线性探测</strong>：冻结编码器、只训练一个线性分类头来评估表征质量，是判断“学到的特征到底有没有用”最常用的探针。</p>
+<p><strong>CKA (Centered Kernel Alignment)｜中心核对齐</strong>：与维度无关的两组表征相似度指标，用来比较不同层、不同模型“学到的表示像不像”<a class="ref" href="https://arxiv.org/abs/1905.00414" rel="noopener" target="_blank">[arXiv]</a>。</p>
+<p><strong>Rollout｜推演</strong>：让世界模型按时间步一步步往前滚、预测未来轨迹；步数一长误差会累积，rollout 长度是精度与成本之间的核心权衡<a class="ref" href="https://arxiv.org/abs/1912.01603" rel="noopener" target="_blank">[arXiv]</a>。</p>
+<p><strong>CEM (Cross-Entropy Method)｜交叉熵方法</strong>：采样一批候选动作序列、按回报保留精英、更新采样分布，反复迭代逼出最优计划；PlaNet、Dreamer 在世界模型里规划用的就是它<a class="ref" href="https://arxiv.org/abs/1811.04551" rel="noopener" target="_blank">[arXiv]</a>。</p>
+<p><strong>MPPI (Model Predictive Path Integral)｜模型预测路径积分</strong>：对大量带噪轨迹按代价加权平均来更新控制量的一类采样式 MPC，不要求动力学可微<a class="ref" href="https://arxiv.org/abs/1707.02342" rel="noopener" target="_blank">[arXiv]</a>。</p>
+<p><strong>MPC (Model Predictive Control)｜模型预测控制</strong>：每一步都重新优化未来一小段时域的计划、只执行第一步，下一步再算——“想一步、走一步”的经典控制框架。</p>
+<p><strong>Behavior Cloning｜行为克隆</strong>：直接监督学习“状态→专家动作”；问题是测试时一旦偏离示范分布，误差会复合放大<a class="ref" href="https://arxiv.org/abs/1011.0686" rel="noopener" target="_blank">[arXiv]</a>。</p>
+<p><strong>Inverse Dynamics Model｜逆动力学模型</strong>：给定当前状态与目标或下一状态，反推应当执行的动作；常用来从没有动作标注的视频里补出动作标签。</p>
+<p><strong>Goal-Conditioned｜目标条件</strong>：模型或策略把目标状态（或目标表征）作为额外输入，输出朝目标前进的动作；INTACT 里的 goal intent 就是这种条件。</p>
+<p><strong>Model-Based RL｜基于模型的强化学习</strong>：先学环境或世界模型，再在模型里规划、或用它生成数据训练策略；与靠真实环境试错的 model-free 相对。</p>
+<p><strong>Dreamer｜梦境智能体</strong>：在学到的世界模型里“想象”轨迹来训练策略的一系列方法，是 model-based RL 在视觉控制任务上的代表作<a class="ref" href="https://arxiv.org/abs/1912.01603" rel="noopener" target="_blank">[arXiv]</a>。</p>
+<p><strong>Action Chunking｜动作分块</strong>：一次预测一段动作序列而不是单步动作，降低推理频率、让长时任务更稳；ACT 等高成功率操作策略的标配<a class="ref" href="https://arxiv.org/abs/2304.13705" rel="noopener" target="_blank">[arXiv]</a>。</p>
+<p><strong>Search-Free Control｜免搜索控制</strong>：不枚举、不采样候选动作序列，直接用学到的条件分布输出动作；INTACT 的核心主张就是把 CEM 的几千个候选降到 0 个<a class="ref" href="https://arxiv.org/abs/2607.26056" rel="noopener" target="_blank">[arXiv]</a>。</p>
+<p><strong>Latent Space｜潜空间</strong>：模型把高维观测压缩成的低维表示空间；世界模型在潜空间里预测与规划，而不是在像素空间里逐帧生成。</p>
+<h2 id="16">16. 圈内俚语：那些上不了文档、但每天都在群里飞的话</h2>
 <p>最后这一章是彩蛋，也是最真实的一章。正式文档里永远不会写"炸炉"和"炼丹"，但会议室里、群聊里、深夜里，大家说的就是这些。懂了它们，你才听得懂同事的半句话。</p>
 <p><strong>炼丹｜训练模型</strong>：指训练大模型，过程黑箱、烧钱、看天吃饭，像道士守在丹炉前等一炉丹成——调超参叫"调丹方"，训到一半崩了叫"炸炉"<a class="ref" href="https://www.c114.net.cn/industry/75936.html" rel="noopener" target="_blank">[c114.net.cn]</a>。</p>
 <p><strong>炼丹炉｜GPU服务器</strong>：承载训练的显卡机与服务器，炉子越大越贵，能炼的丹也越大。</p>
@@ -711,7 +718,7 @@ document.querySelectorAll('table').forEach(function(t){
 
 
 <div class="colophon">
-  <p><strong>AI 圈黑话大全</strong>　修订版 v4 · 2026 年 12 月</p>
+  <p><strong>AI 圈黑话大全</strong>　修订版 v5 · 2026 年 12 月</p>
   <p>由 <span class="site">fiddling 科技工作室</span> 发起整理　·　<span class="site">fiddling.work</span></p>
   <p>本册为开放草案，欢迎任何人补充、纠错、推翻。</p>
   <p>文字内容采用 CC BY 4.0 许可，转载或改编请注明出处。</p>

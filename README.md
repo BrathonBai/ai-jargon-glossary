@@ -2,7 +2,7 @@
 
 **读懂智能体时代的通用语。**
 
-由 **fiddling 科技工作室** 发起整理 · [fiddling.work](https://fiddling.work) 15 章 338 条，每条一句话解释，配 18 张矢量示意图。
+由 **fiddling 科技工作室** 发起整理 · [fiddling.work](https://fiddling.work) 16 章 366 条，每条一句话解释，配 19 张矢量示意图。
 
 > 在线读：**[heihua.fiddling.work](https://heihua.fiddling.work/)**
 
@@ -34,23 +34,24 @@
 | 12 | 生态、组织与人机协作 | 23 |
 | 13 | 具身智能与物理 AI | 19 |
 | 14 | 治理、合规与责任 | 22 |
-| 15 | 圈内俚语（附章） | 35 |
+| 15 | 世界模型与表征学习 | 23 |
+| 16 | 圈内俚语（附章） | 35 |
 
-合计 **338** 条。
+合计 **366** 条。
 
 ## 怎么读
 
 - **网页版**：[heihua.fiddling.work](https://heihua.fiddling.work/)（Cloudflare 托管），或直接打开仓库里的 [index.html](index.html)。
 - **深色模式**：跟随系统偏好自动切换；也可点右上角按钮，或用 [heihua.fiddling.work/?theme=dark](https://heihua.fiddling.work/?theme=dark) 固定深色（打印始终是白底）。
 - **镜像**：[brathonbai.github.io/ai-jargon-glossary](https://brathonbai.github.io/ai-jargon-glossary/)（GitHub Pages）。
-- **打印版**：[ai-jargon-glossary.pdf](ai-jargon-glossary.pdf)，A4 排版，约 42 页。
+- **打印版**：[ai-jargon-glossary.pdf](ai-jargon-glossary.pdf)，A4 排版。
 - 单文件 HTML，无外部图片依赖，断网可用。
 
 ## 几个设计取舍
 
 - **每条一句话**。不写论文，只给能立刻用上的定义；需要深挖的，文末带溯源链接。
-- **配图全部矢量**。18 张 SVG 跟随版面缩放，打印不失真——不用位图，就不会出现"截图缩放后糊成一片"。
-- **收录圈内俚语**。第 15 章是彩蛋：炼丹、炸炉、出丹、蒸馏同事、养虾、AI 味……这些不会写进文档，但每天都在群里飞。
+- **配图全部矢量**。19 张 SVG 跟随版面缩放，打印不失真——不用位图，就不会出现"截图缩放后糊成一片"。
+- **收录圈内俚语**。第 16 章是彩蛋：炼丹、炸炉、出丹、蒸馏同事、养虾、AI 味……这些不会写进文档，但每天都在群里飞。
 
 ## 版本
 
@@ -59,6 +60,8 @@
 | v1（2026-12-04） | 七章 146 条 |
 | v2（2026-12-05） | 增补八章 192 条，共 338 条 |
 | v3（2026-12-05） | 全部配图重绘为矢量图，修复裁切与图注问题 |
+| v4（2026-12-07） | 补齐后训练、RLVR 等 5 条；深色模式 |
+| v5（2026-12-16） | 新增「世界模型与表征学习」一章 23 条，共 366 条；补 JEPA 示意图 |
 
 ## 关于引用
 
