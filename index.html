@@ -250,13 +250,13 @@ try{
 <div class="title-block">
   <h1>AI圈黑话大全</h1>
   <p class="subtitle">读懂智能体时代的通用语</p>
-  <p class="date">报告日期：2026年12月21日 · 修订版 v6</p>
+  <p class="date">报告日期：2026年12月21日 · 修订版 v7</p>
   <p class="date">初版2026年12月4日 · 七章146条 ｜ 增补版新增八章192条</p><p class="byline">由 <a href="https://fiddling.work" target="_blank" rel="noopener">fiddling 科技工作室</a> 发起整理 · <a href="https://fiddling.work" target="_blank" rel="noopener">fiddling.work</a></p>
 </div>
 
 <div class="summary-card">
   <strong>简介</strong><br>
-  大模型把对话变成了接口，智能体则把对话变成了行动。围绕这一转变，一套新词汇正在迅速定型：从训练与推理的工程底座，到Harness与循环工程的运行框架，再到MCP、A2A等互联标准，词元与支付协议重写商业计量，RSI与可信治理划出能力和责任的边界。对开发者，这是读懂文档、选型框架的前提；对创业者，这是判断生态位的坐标系；对行业观察者，这是分辨技术实质与概念包装的钥匙。本版在初版七大分类146个词条的基础上，增补八章192个词条，在初版章节内补齐后训练、RLVR等5条，并新增「世界模型与表征学习」一章23条、「模型名字里的密码」一章27条、API 中转站等6条，按十七大分类收录399个词条：新增模型形态与能力边界、工程化四层楼（提示·上下文·Harness·循环）、评测观测与成本、算力与基础设施、生态组织与人机协作、具身智能与物理AI、治理合规与责任、世界模型与表征学习、模型名字里的密码，并以一章圈内俚语收尾。每条一句话精准解释，帮助读者快速掌握智能体时代的通用语。全文配图均已重绘为矢量图，与正文同色系、可随版面缩放，打印不失真。
+  大模型把对话变成了接口，智能体则把对话变成了行动。围绕这一转变，一套新词汇正在迅速定型：从训练与推理的工程底座，到Harness与循环工程的运行框架，再到MCP、A2A等互联标准，词元与支付协议重写商业计量，RSI与可信治理划出能力和责任的边界。对开发者，这是读懂文档、选型框架的前提；对创业者，这是判断生态位的坐标系；对行业观察者，这是分辨技术实质与概念包装的钥匙。本版在初版七大分类146个词条的基础上，增补八章192个词条，在初版章节内补齐后训练、RLVR等5条，并新增「世界模型与表征学习」一章23条、「模型名字里的密码」一章27条、「接口与命令行」一章16条、API 中转站等6条，按十八大分类收录415个词条：新增模型形态与能力边界、工程化四层楼（提示·上下文·Harness·循环）、评测观测与成本、算力与基础设施、生态组织与人机协作、具身智能与物理AI、治理合规与责任、世界模型与表征学习、模型名字里的密码、接口与命令行，并以一章圈内俚语收尾。每条一句话精准解释，帮助读者快速掌握智能体时代的通用语。全文配图均已重绘为矢量图，与正文同色系、可随版面缩放，打印不失真。
 
 <br><br>
 <strong>关于这本册子</strong><br>
@@ -284,7 +284,8 @@ try{
     <li><a href="#14">治理、合规与责任</a></li>
     <li><a href="#15">世界模型与表征学习</a></li>
     <li><a href="#16">模型名字里的密码</a></li>
-    <li><a href="#17">圈内俚语（附章）</a></li>
+    <li><a href="#17">接口与命令行</a></li>
+    <li><a href="#18">圈内俚语（附章）</a></li>
   </ol>
 </nav>
 
@@ -703,7 +704,25 @@ try{
 <p><strong>Thinking / Reasoner / R1｜推理档</strong>：同一模型的“先想后答”版本，名字里直接告诉你它会多花时间思考。</p>
 <p><strong>7B / 70B / 405B｜参数量</strong>：B = billion（十亿），数字就是参数规模；同名模型常按这个分档。</p>
 <p><strong>A22B｜激活参数</strong>：MoE 模型“总参数 235B、每词元激活 22B”的写法，例如 Qwen3-235B-A22B。</p>
-<h2 id="17">17. 圈内俚语：那些上不了文档、但每天都在群里飞的话</h2>
+<h2 id="17">17. 接口与命令行</h2>
+<p>程序怎么调用模型、密钥怎么认证、人又怎么在终端里直接使唤它——这一章是“动手”的入口。API、API Key、CLI 是全书正文里出现频率最高、却一直没有单独收词的三个词，这次补齐。</p>
+<p><strong>API (Application Programming Interface)｜应用程序接口</strong>：软件之间约定好的调用入口；模型的推理能力要先包成 API，别的程序才调得动它。</p>
+<p><strong>RESTful API｜表述性状态转移接口</strong>：用 URL 指代资源、用 GET/POST 等方法指代动作的接口风格；绝大多数大模型 API 都是这一套。</p>
+<p><strong>OpenAI-compatible API｜OpenAI 兼容接口</strong>：路由、请求体、响应格式都对齐 OpenAI /v1/chat/completions 的接口约定；客户端只改 base URL 和 key 就能换模型、换供应商，是整个行业的“普通话”。</p>
+<p><strong>Endpoint｜端点</strong>：API 的具体访问地址，比如 /v1/chat/completions；一个模型服务通常提供多个端点。</p>
+<p><strong>Base URL｜接口根地址</strong>：SDK 或客户端里配置的服务根地址，具体端点会自动拼在后面；换官方、中转还是自建，往往只改这一项。</p>
+<p><strong>API Key｜API 密钥</strong>：调用方用来证明身份、并按量计费的一串密钥；泄露出去，别人就能刷你的额度。</p>
+<p><strong>Bearer Token｜持有者令牌</strong>：放在 Authorization: Bearer xxx 请求头里的一串凭证，字面意思是“谁持有谁就能用”——所以泄露的代价很高。</p>
+<p><strong>SDK (Software Development Kit)｜软件开发工具包</strong>：把 API 调用封装成函数、类和类型的代码包，省得自己手写 HTTP 请求。</p>
+<p><strong>CLI (Command-Line Interface)｜命令行界面</strong>：用文本命令驱动程序的界面；对智能体来说，CLI 是最顺手的“手”——能跑脚本、接管道、读退出码，Claude Code、Codex CLI 都属于这一类。</p>
+<p><strong>TUI (Terminal User Interface)｜终端用户界面</strong>：在终端里画出来的全屏交互界面，区别于只一行行打印文本的 CLI。</p>
+<p><strong>REPL (Read-Eval-Print Loop)｜交互式解释器</strong>：读一行、求值、打印、再循环的交互方式，常用来试提示词和调接口。</p>
+<p><strong>Rate Limit｜速率限制</strong>：单位时间内允许的请求数或词元数上限（如 RPM / TPM）；超了通常返回 HTTP 429。</p>
+<p><strong>Quota｜配额</strong>：账户还剩多少可用额度或消费上限；用完会被拒绝，得充值或等下个周期。</p>
+<p><strong>Webhook｜回调</strong>：服务端主动往你给的 URL 发 HTTP 通知，用来接收异步任务的完成事件。</p>
+<p><strong>SSE (Server-Sent Events)｜服务器推送事件</strong>：服务器用一条长连接持续往客户端推文本，是大模型流式输出最常见的传输方式<a class="ref" href="https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events" target="_blank" rel="noopener">[MDN]</a>。</p>
+<p><strong>curl｜命令行 HTTP 工具</strong>：在终端里直接发 HTTP 请求的命令，调 API 最快的“浏览器”。</p>
+<h2 id="18">18. 圈内俚语：那些上不了文档、但每天都在群里飞的话</h2>
 <p>最后这一章是彩蛋，也是最真实的一章。正式文档里永远不会写"炸炉"和"炼丹"，但会议室里、群聊里、深夜里，大家说的就是这些。懂了它们，你才听得懂同事的半句话。</p>
 <p><strong>炼丹｜训练模型</strong>：指训练大模型，过程黑箱、烧钱、看天吃饭，像道士守在丹炉前等一炉丹成——调超参叫"调丹方"，训到一半崩了叫"炸炉"<a class="ref" href="https://www.c114.net.cn/industry/75936.html" rel="noopener" target="_blank">[c114.net.cn]</a>。</p>
 <p><strong>炼丹炉｜GPU服务器</strong>：承载训练的显卡机与服务器，炉子越大越贵，能炼的丹也越大。</p>
@@ -754,7 +773,7 @@ document.querySelectorAll('table').forEach(function(t){
 
 
 <div class="colophon">
-  <p><strong>AI 圈黑话大全</strong>　修订版 v6 · 2026 年 12 月</p>
+  <p><strong>AI 圈黑话大全</strong>　修订版 v7 · 2026 年 12 月</p>
   <p>由 <span class="site">fiddling 科技工作室</span> 发起整理　·　<span class="site">fiddling.work</span></p>
   <p>本册为开放草案，欢迎任何人补充、纠错、推翻。</p>
   <p>文字内容采用 CC BY 4.0 许可，转载或改编请注明出处。</p>
